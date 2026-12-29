@@ -1,0 +1,33 @@
+/* COLAB ACE - extra styles (credit link + drying page).
+   Part of COLAB ACE, a GPL-3.0 derivative of multiACE by @decay71. */
+header h1 .colab-credit {
+  font-size: 11.5px; font-weight: 400; margin-left: 10px;
+  color: inherit; opacity: .7; text-decoration: none; white-space: nowrap;
+}
+header h1 .colab-credit:hover { opacity: 1; text-decoration: underline; }
+
+.colab-dry { max-width: 1100px; }
+.colab-dry h2 { margin: 4px 0 6px; }
+.colab-dry-grid {
+  display: grid; gap: 14px; margin: 14px 0;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+}
+.colab-dry-card {
+  border: 1px solid rgba(127,127,127,.35); border-radius: 10px;
+  padding: 12px 14px; background: rgba(127,127,127,.06);
+}
+.colab-dry-card.running { border-color: #f0a020; box-shadow: 0 0 0 1px #f0a02055 inset; }
+.colab-dry-card h3 { margin: 0 0 8px; display: flex; align-items: center; gap: 8px; }
+.colab-dry-card h3 small { opacity: .7; font-weight: 400; }
+.colab-dry-state {
+  margin-left: auto; font-size: 12px; font-weight: 600; padding: 2px 9px;
+  border-radius: 999px; background: rgba(127,127,127,.2);
+}
+.colab-dry-state.on { background: #f0a020; color: #1a1a1a; }
+.colab-dry-readings { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; margin-bottom: 8px; }
+.colab-dry-card .dry-row { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin: 6px 0; }
+.colab-dry-card .dry-row input[type=number] { width: 70px; }
+.colab-dry-presets { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0; }
+.colab-dry-actions { display: flex; gap: 8px; margin: 10px 0 6px; }
+.colab-dry-actions button { font-size: 14px; padding: 6px 14px; }
+.colab-dry-note { margin-top: 4px; }
