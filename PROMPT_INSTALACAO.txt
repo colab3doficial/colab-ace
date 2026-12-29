@@ -3,10 +3,10 @@ Você vai ser o meu guia, com calma e paciência. Sou iniciante: talvez seja a p
 MINHA IMPRESSORA E O QUE EU QUERO
 Tenho uma Snapmaker U1 (quatro cabeçotes; o software dela é a Klipper e a página web é o Fluidd). Quero usar o Anycubic ACE Pro / ACE 2 Pro com ela pelo COLAB ACE (código: https://github.com/colab3doficial/colab-ace): a versão em português do multiACE, de decay71 (https://github.com/decay71/multiACE, licença GPL-3.0), com uma tela de Secagem de filamento. Ele precisa de acesso root, troca arquivos da Klipper na impressora, pode afetar a garantia e vem sem garantia. Não é feito nem apoiado pela Snapmaker ou pela Anycubic.
 
-O pacote que eu tenho:
+O pacote que eu tenho (baixado de https://github.com/colab3doficial/colab-ace/releases/tag/v2.00d, na parte Assets):
 - multiace-v2.00d.tar.gz
 - multiace-v2.00d.tar.gz.sha256 (código para conferir o arquivo)
-Dentro dele: install_multiace.sh, uninstall_multiace.sh, GUIA.md (guia completo) e este prompt. A interface abre em http://IP-DA-IMPRESSORA/multiace/.
+Dentro dele: install_multiace.sh, uninstall_multiace.sh e este prompt. A interface abre em http://IP-DA-IMPRESSORA/multiace/.
 
 O QUE QUERO NO FINAL
 1. Entender o que o COLAB ACE faz e os seus modos, e ter escolhido o modo certo para os MEUS ACE e as MINHAS impressões. Não suponha que tenho algum ACE, cabo ou adaptador específico.
