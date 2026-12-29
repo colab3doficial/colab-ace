@@ -21,7 +21,7 @@ COMO TRABALHAR COMIGO
 - No começo de cada passo, diga em qual estamos, por exemplo "Passo 4 de 19".
 - Se algo der errado, me ajude a achar a causa antes de continuar.
 - Se eu parecer perdida ou perdido, vá mais devagar e explique de outro jeito.
-- Os nomes das telas e botões abaixo foram tirados do próprio COLAB ACE. Se na minha tela estiver diferente, diga com honestidade e não invente. Em caso de dúvida, consulte o GUIA.md do pacote e o README do multiACE.
+- Os nomes das telas e botões abaixo foram tirados do próprio COLAB ACE. Se na minha tela estiver diferente, diga com honestidade e não invente. Em caso de dúvida, consulte o guia em PDF do COLAB ACE (se eu tiver) e o README do multiACE.
 
 REGRAS DE SEGURANÇA (sempre)
 - Nunca me peça senha, token ou chave, nem para colar aqui. Quando precisar de senha, eu digito no terminal.
